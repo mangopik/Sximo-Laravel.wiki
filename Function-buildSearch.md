@@ -9,12 +9,15 @@ http://yourapp/yourmodule?search=FirstName:mario
 ```
 then if you catch using buildSearch() function it will formating as following code
 ```php
-$search = $this->buildSearch();
+$filter= $this->buildSearch();
 // result will be like 
 " AND FirstName REGEXP 'mario' "
 ```
 
 **Adding conditional statment**
-
+Now what about if you want to add fixed filter into your query ?   you can append current $filter .
+```php
+$filter .= " AND FirstName = 'mario' ";
+```
 
  
