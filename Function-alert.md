@@ -5,5 +5,5 @@ $message = SiteHelpers::alert( $opt , $text );
 ```
 
 **Option**
-* $opt | error , success , alert 
+* $opt | error , success , warning
 * $text | Text/Note to display
