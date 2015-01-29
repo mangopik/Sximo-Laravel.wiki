@@ -16,12 +16,9 @@ BaseController
 BaseModel 
 * [Function makeInfo()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-makeInfo)
 * [Function getRows()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-getRows)
-* function getRow()
-* function insetRow()
-* function validateAccess()
+* [Function getRow()] (#)
+* [Function insetRow()] (#)
+* [Function validateAccess()] (#)
 
 SiteHelpers
-* function avatar()
-* function trackUriSegment()
-* function getComboselect()
-* function validatePost()
+* [Function avatar()] (#)
