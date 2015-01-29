@@ -1,0 +1,1 @@
+This function used for filtering wich group are able to view , edit , view detail , remove and download .
