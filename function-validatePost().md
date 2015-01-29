@@ -15,7 +15,7 @@ You can do before insert . example you need to format password before save it in
 ```php
 $data = $this->validatePost('module_name');
 // reformat / overide
-$data = md5(Input::get('password'));
+$data['password'] = md5(Input::get('password'));
 // Insert / update into database
 $ID = $this->model->insertRow($data , Input::get('primary_key'));
 ```
