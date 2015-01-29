@@ -24,7 +24,7 @@ When you done make configuration via visual table editor , then you can grab all
 ```php
 $tables = $this->info['config']['grid']
 ```
-// all Result are in array format 
+All Result are in array format 
 ```php
 [
 	{
