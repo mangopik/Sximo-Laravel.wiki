@@ -19,11 +19,25 @@ The result will contain array info
 }
 ```
 
-Get table setting 
+**Get table setting** 
+When you done make configuration via visual table editor , then you can grab all setting  
 ```php
-$this->info['config']['grid']
+$tables = $this->info['config']['grid']
+~``
+all Result are in array format 
+```php
+[
+	{
+		'show'		: "1 = show , 0 = Hide",
+		"detail" 	: "1 = show , 0 = Hide",
+		"field"		: "fieldname",
+		"label"		: "label / caption ",
+	},
+]
 ```
-Get Form setting 
+
+
+**Get Form setting** 
 ```php
 $this->info['config']['forms']
 ```
