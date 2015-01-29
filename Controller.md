@@ -24,18 +24,18 @@ Make sure all parent function are available for controller
 ```php
 parent::__construct();
 ```
-Initialize Model for current controller 
+Initialize Model for current controller and make it available for all function inside this controller 
 ```php
 $this->model = new Yourmodule();
 ```
-Get all module configuration . 
+Get all module configuration and make it available for all function inside this controller 
 ```php
 $this->info = $this->model->makeInfo( $this->module);
 ```
 please refference to function **makeInfo()**
 
 ***
-Get Access Permission settion for current controller 
+Get Access Permission settion for current controller  and make it available for all function inside this controller 
 ```php
 $this->access = $this->model->validAccess($this->info['id']);
 ```
