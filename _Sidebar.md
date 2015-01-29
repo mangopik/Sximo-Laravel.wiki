@@ -4,7 +4,7 @@ Module Structure
 * [views](#)
 
 BaseController
-* function getDownload()
+* [function getDownload()] (https://github.com/mangopik/Sximo-Laravel/wiki/function-getDownload%28%29)
 * function trackUriSegment()
 * function getComboselect()
 * function validatePost()
