@@ -4,6 +4,10 @@ This function used for quick lookup database table, usually used for dropdown se
 ```html
 http://yourapp/yourmodule/comboselect?filter=table|key|fieldtodisplay
 ```
+Filter are separated by (|) mark and have 3 arguments 
+```php
+table|primarykeyfield|fieldtodisplay
+```
 
 **Option**
 
