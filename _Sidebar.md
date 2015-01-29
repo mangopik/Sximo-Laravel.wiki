@@ -9,7 +9,7 @@ BaseController
 * function getComboselect()
 * [function validatePost()] (https://github.com/mangopik/Sximo-Laravel/wiki/function-validatePost)
 * [function validateForm()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-validateForm)
-* function validAccess()
+* [Function validAccess()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-ValidAccess)
 * function inputLogs()
 * function postSearch()
 
