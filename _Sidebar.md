@@ -1,5 +1,5 @@
 Module Structure
-* [controller] (#)
+* [controller] (https://github.com/mangopik/Sximo-Laravel/wiki/Controller)
 * [Model](#)
 * [views](#)
 
