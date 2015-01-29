@@ -17,7 +17,7 @@ BaseModel
 * [Function makeInfo()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-makeInfo)
 * [Function getRows()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-getRows)
 * [Function getRow()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-getRow)
-* [Function insetRow()] (#)
+* [Function insetRow()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-insertRow)
 * [Function validateAccess()] (#)
 
 SiteHelpers
