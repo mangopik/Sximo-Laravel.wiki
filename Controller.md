@@ -40,11 +40,19 @@ Get Access Permission settion for current controller  and make it available for 
 $this->access = $this->model->validAccess($this->info['id']);
 ```
 the result will contain array task permission info for group users
-```
-is_view = allow to view 
-is_edit = allow to edit 
-is_add  = allow to add new 
-is_remove = allow to remove 
+```php
+{
+"is_view" : "1" ,
+"is_detail" : "1" 
+"is_edit" : "1" ,
+"is_add"  : "1",
+"is_remove" : "1",
+"is_global" : "1",
+"is_excel" : "1",
+
+}
+// Note : 1 is allowed , 0 is not allowed
+
 
 ```
 
