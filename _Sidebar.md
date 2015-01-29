@@ -10,7 +10,7 @@ BaseController
 * [function validatePost()] (https://github.com/mangopik/Sximo-Laravel/wiki/function-validatePost)
 * [function validateForm()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-validateForm)
 * [Function validAccess()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-ValidAccess)
-* function inputLogs()
+* [Function inputLogs()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-inputLogs)
 * function postSearch()
 
 BaseModel 
