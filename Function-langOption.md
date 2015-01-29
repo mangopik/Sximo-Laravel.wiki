@@ -1,9 +1,11 @@
 This function used to view available languanges
+
 **Usage**
 ```php
 $langs = SiteHelpers::langOpt();
 ``` 
 **Output**
+
 The result in array format , each item will have info as following code
 ```php
 [{
