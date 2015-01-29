@@ -4,8 +4,11 @@ This function used to view available languanges
 $langs = SiteHelpers::langOpt();
 ``` 
 **Output**
+The result in array format , each item will have info as following code
 ```php
-{
-
-}
+[{
+"name":"languange name",
+"folder":"Languange Folder",
+"author":"languange author"
+},]
 ```
