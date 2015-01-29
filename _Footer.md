@@ -1,4 +1,1 @@
-Relation Function BaseModel
-
-* InsetRow()
-* getRows() 
+Copyright 2015 . mangopik TM
