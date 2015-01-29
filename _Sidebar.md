@@ -5,13 +5,14 @@ BaseController
 * function validatePost()
 
 BaseModel 
-* function gerDownload()
-* function trackUriSegment()
-* function getComboselect()
-* function validatePost()
+* function makeInfo()
+* function getRows()
+* function getRow()
+* function insetRow()
+* function validateAccess()
 
 SiteHelpers
-* function gerDownload()
+* function avatar()
 * function trackUriSegment()
 * function getComboselect()
 * function validatePost()
