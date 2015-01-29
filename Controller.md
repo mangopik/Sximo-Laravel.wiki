@@ -32,7 +32,7 @@ Get all module configuration and make it available for all function inside this 
 ```php
 $this->info = $this->model->makeInfo( $this->module);
 ```
-please refference to function **makeInfo()**
+please refference to function [Function makeInfo()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-makeInfo)
 
 ***
 Get Access Permission settion for current controller  and make it available for all function inside this controller 
