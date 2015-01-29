@@ -1,11 +1,11 @@
 This function used for retrieve data with spesific table . Function only available for module created via **Code Builder**
 
 **Usage**
-```
+```php
 $row = $this->model->getRows( $argument  )
 ```
 **Option**
-```
+```php
 $argument  = array 
 (
 	'page' 		=> '0' , // number of page to display 
