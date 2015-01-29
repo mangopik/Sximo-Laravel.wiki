@@ -26,4 +26,5 @@ SiteHelpers
 * [Function avatar()] (#)
 * [Function alert()] (#)
 * [Function encryptID()] (#)
+* [Function gridDisplay()] (#)
 
