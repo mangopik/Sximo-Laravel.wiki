@@ -35,5 +35,12 @@ $this->info = $this->model->makeInfo( $this->module);
 please refference to function **makeInfo()**
 
 ***
+Get Access Permission settion for current controller 
+```php
+$this->access = $this->model->validAccess($this->info['id']);
+```
+
+### public function getIndex()
+
 
  
