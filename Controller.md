@@ -16,3 +16,12 @@ class YourmoduleController extends BaseController {
 	public function postDestroy(){// removew current row}		
 }
 ```
+
+### public function __construct()
+This is important part of controller . 
+Make sure all parent function are available for controller 
+```
+parent::__construct();
+```
+
+ 
