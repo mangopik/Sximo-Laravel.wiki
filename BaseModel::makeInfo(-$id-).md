@@ -6,5 +6,12 @@ $this->info = $this->model->makeInfo( 'module_name');
 ```
 
 **Output**
+```
+The result will contain array info 
+{
+ 'id' : ' Module ID ' 
+
+}
+```
 
 
