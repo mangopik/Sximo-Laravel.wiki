@@ -1,4 +1,4 @@
-This function used to view available languanges
+This function used for view available languanges
 
 **Usage**
 ```php
