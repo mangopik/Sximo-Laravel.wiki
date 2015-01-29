@@ -15,8 +15,17 @@ The result will contain array info
 	note : module note
 	table : primary database table uses for crud transaction 
 	key : primary key table
-	field : all field table name  
+	config: all field table name and fields form name   
 }
+```
+
+Get table setting 
+```php
+$this->info['config']['grid']
+```
+Get Form setting 
+```php
+$this->info['config']['forms']
 ```
 
 
