@@ -1,5 +1,7 @@
 This function used for filtering/search rows . using $_GET method with 'search' as get params via url browser .
 so if your url contain **?search=** then function will automatic collect info from get value .
+
+
 **Example Usage**
 if browser url tell address 
 ```php
@@ -11,6 +13,8 @@ $search = $this->buildSearch();
 // result will be like 
 " AND FirstName REGEXP 'mario' "
 ```
+
+**Adding conditional statment**
 
 
  
