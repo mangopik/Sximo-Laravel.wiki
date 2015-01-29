@@ -1,3 +1,8 @@
+Module Structure
+* controller
+* Model
+* views
+
 BaseController
 * function getDownload()
 * function trackUriSegment()
