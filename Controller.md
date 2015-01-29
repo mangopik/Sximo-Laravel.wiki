@@ -19,9 +19,14 @@ class YourmoduleController extends BaseController {
 
 ### public function __construct()
 This is important part of controller . 
+
 Make sure all parent function are available for controller 
-```
+```php
 parent::__construct();
+```
+Initialize Model for current controller 
+```php
+$this->model = new Employee();
 ```
 
  
