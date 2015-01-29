@@ -11,7 +11,7 @@ BaseController
 * [Function validateForm()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-validateForm)
 * [Function validAccess()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-ValidAccess)
 * [Function inputLogs()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-inputLogs)
-* [Function postSearch()] (#)
+* [Function buildSearch()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-buildSearch)
 
 BaseModel 
 * function makeInfo()
