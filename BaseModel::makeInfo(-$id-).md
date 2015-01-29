@@ -24,48 +24,45 @@ When you done make configuration via visual table editor , then you can grab all
 ```php
 $tables = $this->info['config']['grid']
 ```
-All Result are in array format 
+All Result are in array format , all field table will have they own setting as following array 
 ```php
-[
-	{
+[{
 		
-		"detail" 		: "1 = show , 0 = Hide",
-		"field"			: "fieldname",
-		"alias"			: "table source of this field ",
-		"label"			: "label / caption ",
-		"view"			: " 1 = show , 0 = Hide ",
-		"sortable"		: "1 = allowed to sort , 0 = Not allowed to sort ",
-		"search"		: "1 = searchable , 0 = Not searchable ",
-		"download"		: "label / caption ",
-		"conn"		: [ {
-						"valid"	: " 1 = active , 0 = Not active",
-						"db"	: " lookup to table name ",
-						"key"	: " lookup relation to  field ",
-						"display"	: "Field to display ",
+"detail" 		: "1 = show , 0 = Hide",
+"field"			: "fieldname",
+"alias"			: "table source of this field ",
+"label"			: "label / caption ",
+"view"			: " 1 = show , 0 = Hide ",
+"sortable"		: "1 = allowed to sort , 0 = Not allowed to sort ",
+"search"		: "1 = searchable , 0 = Not searchable ",
+"download"		: "label / caption ",
+"conn"		: [ {
+				"valid"	: " 1 = active , 0 = Not active",
+				"db"	: " lookup to table name ",
+				"key"	: " lookup relation to  field ",
+				"display"	: "Field to display ",
 
-					} ],
-		"attribute"	: 	[
+			} ],
+"attribute"	: 	[
 
-							"hyperlink" : 
-							{
-								"active"	: "1 = field are active as link , 0 = no active ",
-								"link"		: " link href ",
-								"target"	: " target open ",
-								"html"		: " additional attribute ",
+					"hyperlink" : 
+					{
+						"active"	: "1 = field are active as link , 0 = no active ",
+						"link"		: " link href ",
+						"target"	: " target open ",
+						"html"		: " additional attribute ",
 
-							},
-							"image" : 
-							{
-								"active"	: "1 = field are active as link , 0 = no active ",
-								"path"		: " path to file ",
-								"size_x"	: " dimension width ",
-								"size_y"	: " dimension height",
+					},
+					"image" : 
+					{
+						"active"	: "1 = field are active as link , 0 = no active ",
+						"path"		: " path to file ",
+						"size_x"	: " dimension width ",
+						"size_y"	: " dimension height",
 
-							},
+					},
 
-						]		
-	},
-]
+	
 ```
 
 
