@@ -1,4 +1,4 @@
-get all configuration info for building CRUD function .
+Get all configuration info for building CRUD function . this is only available for module created via **Code Builder** 
 
 **usage**
 ```php
