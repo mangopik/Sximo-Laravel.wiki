@@ -23,8 +23,8 @@ The result will contain array info
 When you done make configuration via visual table editor , then you can grab all setting  
 ```php
 $tables = $this->info['config']['grid']
-~``
-all Result are in array format 
+```
+// all Result are in array format 
 ```php
 [
 	{
