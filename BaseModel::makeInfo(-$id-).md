@@ -41,5 +41,16 @@ All Result are in array format
 ```php
 $this->info['config']['forms']
 ```
+All Result are in array format 
+```php
+[
+	{
+		'show'		: "1 = show , 0 = Hide",
+		"detail" 	: "1 = show , 0 = Hide",
+		"field"		: "fieldname",
+		"label"		: "label / caption ",
+	},
+]
+```
 
 
