@@ -14,8 +14,8 @@ BaseController
 * [Function buildSearch()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-buildSearch)
 
 BaseModel 
-* function makeInfo()
-* function getRows()
+* [Function makeInfo()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-makeInfo)
+* [Function getRows()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-getRows)
 * function getRow()
 * function insetRow()
 * function validateAccess()
