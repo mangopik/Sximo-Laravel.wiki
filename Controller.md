@@ -39,6 +39,14 @@ Get Access Permission settion for current controller
 ```php
 $this->access = $this->model->validAccess($this->info['id']);
 ```
+the result will contain array task permission info for group users
+```
+is_view = allow to view 
+is_edit = allow to edit 
+is_add  = allow to add new 
+is_remove = allow to remove 
+
+``
 
 ### public function getIndex()
 
