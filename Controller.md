@@ -26,7 +26,14 @@ parent::__construct();
 ```
 Initialize Model for current controller 
 ```php
-$this->model = new Employee();
+$this->model = new Yourmodule();
 ```
+Get all module configuration . 
+```php
+$this->info = $this->model->makeInfo( $this->module);
+```
+please refference to function **makeInfo()**
+
+***
 
  
