@@ -1,8 +1,12 @@
 BaseController
-* function gerDownload()
+* function getDownload()
 * function trackUriSegment()
 * function getComboselect()
 * function validatePost()
+* function validateForm()
+* function validAccess()
+* function inputLogs()
+* function postSearch()
 
 BaseModel 
 * function makeInfo()
