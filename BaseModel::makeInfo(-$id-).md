@@ -28,10 +28,42 @@ All Result are in array format
 ```php
 [
 	{
-		'show'		: "1 = show , 0 = Hide",
-		"detail" 	: "1 = show , 0 = Hide",
-		"field"		: "fieldname",
-		"label"		: "label / caption ",
+		
+		"detail" 		: "1 = show , 0 = Hide",
+		"field"			: "fieldname",
+		"alias"			: "table source of this field ",
+		"label"			: "label / caption ",
+		"view"			: " 1 = show , 0 = Hide ",
+		"sortable"		: "1 = allowed to sort , 0 = Not allowed to sort ",
+		"search"		: "1 = searchable , 0 = Not searchable ",
+		"download"		: "label / caption ",
+		"conn"		: [ {
+						"valid"	: " 1 = active , 0 = Not active",
+						"db"	: " lookup to table name ",
+						"key"	: " lookup relation to  field ",
+						"display"	: "Field to display ",
+
+					} ],
+		"attribute"	: 	[
+
+							"hyperlink" : 
+							{
+								"active"	: "1 = field are active as link , 0 = no active ",
+								"link"		: " link href ",
+								"target"	: " target open ",
+								"html"		: " additional attribute ",
+
+							},
+							"image" : 
+							{
+								"active"	: "1 = field are active as link , 0 = no active ",
+								"path"		: " path to file ",
+								"size_x"	: " dimension width ",
+								"size_y"	: " dimension height",
+
+							},
+
+						]		
 	},
 ]
 ```
