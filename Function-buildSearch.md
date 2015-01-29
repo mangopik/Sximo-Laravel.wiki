@@ -3,6 +3,7 @@ so if your url contain **?search=** then function will automatic collect info fr
 
 
 **Example Usage**
+
 if browser url tell address 
 ```php
 http://yourapp/yourmodule?search=FirstName:mario
@@ -15,9 +16,10 @@ $filter= $this->buildSearch();
 ```
 
 **Adding conditional statment**
+
 Now what about if you want to add fixed filter into your query ?   you can append current $filter .
 ```php
-$filter .= " AND FirstName = 'mario' ";
+$filter .= " AND Status = 'mario' ";
 ```
 
  
