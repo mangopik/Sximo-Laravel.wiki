@@ -1,4 +1,4 @@
-This function is used to store log into database , you can put your own text/note into log message 
+This function is used for store log into database , you can put your own text/note into log message 
 
 **Usage**
 ```php
