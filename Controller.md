@@ -46,7 +46,7 @@ is_edit = allow to edit
 is_add  = allow to add new 
 is_remove = allow to remove 
 
-``
+```
 
 ### public function getIndex()
 
