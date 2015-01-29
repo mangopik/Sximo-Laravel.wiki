@@ -8,7 +8,7 @@ BaseController
 * function trackUriSegment()
 * function getComboselect()
 * [function validatePost()] (https://github.com/mangopik/Sximo-Laravel/wiki/function-validatePost)
-* function validateForm()
+* [function validateForm()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-validateForm)
 * function validAccess()
 * function inputLogs()
 * function postSearch()
