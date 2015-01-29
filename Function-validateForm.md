@@ -6,6 +6,7 @@ $rules = $this->validateForm();
 ```
 
 **Overide validate post using your own validating**
+
 you can use all validation rules from laravel http://laravel.com/docs/4.2/validation
 
 **Example Usage**
