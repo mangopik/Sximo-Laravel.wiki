@@ -6,8 +6,8 @@ Every generated modules has they own model .
 <?php
 class Employee extends BaseModel  {
 	
-	protected $table = 'employee';
-	protected $primaryKey = 'EmployeeId';
+	protected $table = 'yourtable';
+	protected $primaryKey = 'primarykey';
 
 	public function __construct() {
 		parent::__construct();
@@ -17,11 +17,11 @@ class Employee extends BaseModel  {
 	public static function querySelect(  ){
 		
 		
-		return "  SELECT employee.* FROM employee  ";
+		return "  SELECT yourtable.* FROM yourtable";
 	}
 	public static function queryWhere(  ){
 		
-		return " WHERE employee.EmployeeId IS NOT NULL   ";
+		return " WHERE yourtable.primarykeyIS NOT NULL   ";
 	}
 	
 	public static function queryGroup(){
