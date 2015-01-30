@@ -1,6 +1,6 @@
 Module Structure
 * [controller] (https://github.com/mangopik/Sximo-Laravel/wiki/Controller)
-* [Model](#)
+* [Model](https://github.com/mangopik/Sximo-Laravel/wiki/Model)
 * [views](#)
 
 BaseController
