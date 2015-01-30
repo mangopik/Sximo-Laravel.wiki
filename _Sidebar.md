@@ -25,6 +25,6 @@ BaseModel
 SiteHelpers
 * [Function avatar()] (#)
 * [Function alert()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-alert)
-* [Function encryptID()] (#)
+* [Function encryptID()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-encryptID)
 * [Function gridDisplay()] (#)
 * [Function langOption()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-langOption)
