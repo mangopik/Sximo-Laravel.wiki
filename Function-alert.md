@@ -1,6 +1,6 @@
 Used to format notification/message . 
 
-** Usage**
+**Usage**
 ```php
 $message = SiteHelpers::alert( $opt , $text );
 ```
