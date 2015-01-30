@@ -12,7 +12,6 @@ BaseController
 * [Function validAccess()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-ValidAccess)
 * [Function inputLogs()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-inputLogs)
 * [Function buildSearch()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-buildSearch)
-* [Function injectPaginate()] (#)
 * [Function masterDetailParam()] (#)
 
 BaseModel 
@@ -20,7 +19,6 @@ BaseModel
 * [Function getRows()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-getRows)
 * [Function getRow()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-getRow)
 * [Function insetRow()] (https://github.com/mangopik/Sximo-Laravel/wiki/Function-insertRow)
-* [Function validateAccess()] (#)
 
 SiteHelpers
 * [Function avatar()] (#)
