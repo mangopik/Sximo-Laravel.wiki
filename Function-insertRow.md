@@ -2,7 +2,11 @@ This function used for insert or update data into database .
 
 **Usage**
 ```php
-$this->model->insertRow( $data , id );
+$data = array(
+'FirstName'=>'Mario',
+'LastName' =>'Teguh'
+);
+$this->model->insertRow( $data , 1 );
 ```
 
 params
