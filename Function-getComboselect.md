@@ -21,6 +21,17 @@ statment:field:operator:value
 ```
 
 
+###Example Usage
+```html
+<select name="groups" id="group_id"></select> 
+
+$(document).ready(function() { 
+	$("#group_id").jCombo("{{ URL::to('users/comboselect?filter=tb_groups:group_id:name')}}",
+	{  selected_value : '' });	 
+});
+```
+
+
 
 
 
