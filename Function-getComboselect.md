@@ -31,6 +31,8 @@ $(document).ready(function() {
 });
 ```
 
+For complete documentation , please refference to [https://github.com/cardeol/jCombo](https://github.com/cardeol/jCombo)
+
 
 
 
