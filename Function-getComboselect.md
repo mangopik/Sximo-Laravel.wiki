@@ -34,6 +34,7 @@ $(document).ready(function() {
 For complete documentation , please refference to [https://github.com/cardeol/jCombo](https://github.com/cardeol/jCombo)
 
 
-
-
+Not work limit.
+In Basemodel method getComboselect( $params , $nested = array()) 
+params $nested not used!
 
